@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<meta name="theme-color" content="#101d3e">
+
+<title>FINAL BOSS: Sky Rivals · Player support</title><link rel="icon" href="data:,">
+<style>
+:root{color-scheme:light;--ink:#111e3c;--blue:#1047be;--sun:#ffcf3f;--paper:#f9f8f2;--line:2px solid var(--ink);--small:0 3px var(--ink);font:100%/1.6 system-ui,-apple-system,'Segoe UI','Noto Sans KR',sans-serif;color:var(--ink);background:var(--paper)}
+*{box-sizing:border-box}body{margin:0}h1,h2,h3,p,ul{margin:0}a{color:#0a4bad;font-weight:750;text-decoration-thickness:.095em;text-underline-offset:.22em}a:hover{text-decoration:underline dashed}a:focus-visible,summary:focus-visible{outline:3px solid #f38027;outline-offset:4px}a,summary{touch-action:manipulation}a,code{overflow-wrap:anywhere}
+p{max-width:69ch}p+p{margin-top:.75rem}:lang(ko){word-break:keep-all;overflow-wrap:anywhere}h1,h2,h3,summary{line-height:1.24;font-weight:880;letter-spacing:-.028em;text-wrap:balance}h1{font-size:clamp(1.9rem,4vw,3.15rem)}h2{font-size:1.26rem}code{font-size:1rem;font-weight:850;background:#ffedaf;padding:.1rem .35rem;border-radius:4px}
+.wrap{width:min(100% - 2.4rem,68rem);margin-inline:auto}header{background:#101d3e;color:white}.bar,.pick,.menu{display:flex;align-items:center;flex-wrap:wrap}.bar{justify-content:space-between;gap:.75rem;padding-block:.85rem}.brand{font-family:Impact,'Arial Black',system-ui,sans-serif;font-weight:1000;font-size:1.55rem;letter-spacing:-.05em;line-height:1;transform:skew(-9deg)}.brand b{color:var(--sun)}.brand em{font:800 .65rem system-ui,sans-serif;letter-spacing:.22em;display:block;margin-top:.2rem}.pick{gap:.25rem}.pick a,.menu a{min-height:44px;display:flex;align-items:center;justify-content:center;text-decoration:none;border-radius:.5rem;padding:.35rem .68rem;font-weight:750;line-height:1.25;font-size:.94rem}.pick a{color:white}.pick a[aria-current],.pick a:hover{color:var(--ink);background:var(--sun)}
+.menu{gap:.3rem;margin-block:1rem}.menu a{color:var(--ink)}.menu a[aria-current]{color:white;background:var(--ink)}.menu a:not([aria-current]):hover{background:#ebe9dd}
+.hero{position:relative;background:var(--blue);color:#fff;border:var(--line);border-radius:1rem;box-shadow:0 5px var(--ink);padding:clamp(1.1rem,3.5vw,2.75rem);isolation:isolate;overflow:hidden}.hero::before{content:'';position:absolute;inset:0 0 0 auto;width:56%;z-index:-2;background:radial-gradient(circle,#b0e6ff 1px,transparent 1.5px) 0/8px 8px;opacity:.33;mask-image:linear-gradient(95deg,transparent,black)}.hero svg{position:absolute;right:0;top:50%;width:32%;transform:translateY(-50%);z-index:-1}.hero .lead{max-width:68%}.hero p{line-height:1.55;margin-top:.8rem}.hero .date{font-size:.89rem;display:inline-block;padding:.25rem .65rem;background:#072d85;color:#fff;border-radius:.4rem}.hero .badge{display:inline-block;background:var(--sun);color:var(--ink);font-weight:850;font-size:.85rem;letter-spacing:.03em;padding:.25rem .7rem;border-radius:.4rem;margin-bottom:1rem}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(17rem,31%);gap:1.5rem;margin-block:2rem 2.5rem;align-items:start}.item,.card,details{background:white;border:var(--line);box-shadow:var(--small);border-radius:.85rem}.sections{display:grid;gap:1rem;min-width:0}.item,.card{padding:clamp(1rem,2.4vw,1.6rem)}.item h2,.card h2{margin-bottom:.85rem}.item h2{display:flex;gap:.6rem;align-items:baseline}.item p,details p,.card p{color:#24385b}.num{font-variant-numeric:tabular-nums;color:var(--blue);font-size:.9em}.card{background:#fff2c6}.card .mail{display:block;min-height:44px;margin:1rem 0;padding:.75rem .5rem;text-align:center;text-decoration:none;border:var(--line);background:var(--sun);border-radius:.55rem;box-shadow:var(--small);color:var(--ink);font-weight:850;font-size:.97rem}.card .mail:hover{background:#ffe897}.card .warn{margin-top:.85rem;font-size:.92rem}.aside{display:grid;gap:1rem;min-width:0}.aside .related{display:flex;flex-direction:column;gap:.4rem}.related a{padding:.7rem .9rem;background:white;color:var(--ink);text-decoration:none;border:var(--line);border-radius:.5rem;display:flex;align-items:center;justify-content:space-between;min-height:46px;gap:.65rem}.related a:hover{background:#e8f2ff}
+summary{display:flex;justify-content:space-between;align-items:center;cursor:pointer;gap:1rem;list-style:none;padding:1.12rem 1.2rem;min-height:58px;font-size:1.11rem}summary::-webkit-details-marker{display:none}summary:after{content:'+';font-weight:850;color:var(--blue);font-size:1.5rem;line-height:1}details[open] summary:after{content:'−'}details[open] summary{background:#e6efff;border-radius:.75rem .75rem 0 0}details div{padding:1rem 1.2rem 1.25rem}footer{font-size:.91rem;border-top:var(--line);padding-block:1rem 2rem;display:flex;justify-content:space-between;align-items:center;gap:.5rem;flex-wrap:wrap}footer a{display:flex;align-items:center;min-height:44px}article{scroll-margin-top:.8rem}
+@media(max-width:54rem){.layout{grid-template-columns:100%}.aside{grid-template-columns:100%}.aside .related{gap:.65rem}.hero .lead{max-width:74%}.hero svg{width:28%}}
+@media(max-width:36rem){.wrap{width:calc(100% - 2rem)}.bar{gap:.75rem;padding-block:.68rem}.brand{font-size:1.22rem}.brand em{font-size:.58rem}.pick a{padding:.4rem .46rem;font-size:.87rem}.menu{flex-wrap:nowrap;gap:.18rem;margin-block:.72rem;justify-content:space-between}.menu a{padding:.4rem .45rem;font-size:.84rem;text-align:center}.hero svg{width:26%;top:.25rem;right:-.15rem;transform:none}.hero .lead{max-width:none}.hero .badge{font-size:.71rem;padding:.25rem .45rem;max-width:79%;margin-bottom:1.25rem}.hero .lead p{font-size:.96rem}.layout{margin-top:1.4rem;gap:1.4rem}h1{font-size:1.8rem}summary{padding:1rem;font-size:1rem}.item h2{font-size:1.15rem}details div{padding:1rem}}
+@media(max-width:23rem){.pick a{padding:.4rem .45rem}.bar{justify-content:center;gap:.48rem}.menu a{font-size:.8rem;min-width:0}.hero svg{display:none}.hero .badge{max-width:100%}}
+@media print{body{background:#fff}.hero,.hero .badge,.hero .date{color:#000;background:white}.hero svg,.hero::before,.pick,.menu,.related{display:none}.layout{display:block}.item,details,.card{box-shadow:none;margin:1rem 0;break-inside:avoid}}
+</style></head><body>
+<header id="languages"><div class="wrap bar"><div class="brand" lang="en">FINAL <b>BOSS</b><em>SKY RIVALS</em></div><nav class="pick" aria-label="Language · 언어 · 言語"><a href="#en" lang="en" hreflang="en">English</a><a href="#ko" lang="ko" hreflang="ko">한국어</a><a href="#ja" lang="ja" hreflang="ja">日本語</a></nav></div></header>
+<main><article id="en" lang="en">
+
+<nav class="menu wrap" aria-label="Help pages"><a href="index.html#en" aria-current="page">Support</a><a href="privacy.html#en">Privacy</a><a href="delete-account.html#en">Delete account</a></nav>
+<div class="wrap"><div class="hero"><svg viewBox="0 0 360 230" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<path d="M87 230 286 0h-60L75 230H0L271 0H110l250 151v74l-127-46 67 51" fill="#65bcff" opacity=".21"/>
+<g stroke="#fff" stroke-width="3" opacity=".86"><path d="m54 84 79-33m84 152 97-41m-252-15 74-31m-32 92 52-23m146-65 45-19m-220-23 62-25"/></g>
+<g transform="translate(209 114) rotate(63)" stroke="#091735" stroke-width="5" stroke-linejoin="round">
+<path d="M-14 49-5 102 0 152 13 49" fill="#ff8033"/><path d="M-9 52 0 103 8 52" fill="#fff4b4" stroke-width="2"/>
+<path d="M-14-31-94 22-96 39-10 26M14-31 94 22 96 39 10 26" fill="#f9fdff"/>
+<path d="M-23-21-77 15-78 34-20 22m43-43 54 36 1 19-58-12" fill="#80c5ff" stroke-width="3"/>
+<path d="M-61 3-63 32-47 30-45-8M61 3 63 32 47 30 45-8" fill="#ffb729" stroke-width="3"/>
+<path d="M-16 23-50 54-48 66-10 56M16 23 50 54 48 66 10 56" fill="#ffcf3f"/>
+<path d="M0-103 Q-34-28-15 61H15Q34-28 0-103Z" fill="#fafcff"/>
+<path d="M0-92Q-10 17 0 57L14 56Q30-24 0-92" fill="#74b8ee" stroke="none"/>
+<path d="M0-56Q-18-40-10-9L0 0 10-9Q18-40 0-56Z" fill="#153b7d"/>
+<path d="M-6-16q-3-14 4-24" stroke="#c5f3ff" stroke-linecap="round"/>
+<path d="M-15 33H14M-17 44H17M-13 55H13" stroke-width="4"/>
+</g><path d="M93 44v26m-13-13h26m207 117v18m-9-9h18" stroke="#ffde56" stroke-width="6"/>
+</svg><div class="lead"><span class="badge" lang="en">FINAL BOSS / SKY RIVALS</span><h1>Player support</h1><p>Get back in the air. Find help with your save, purchases and online matches.</p></div></div>
+<div class="layout"><div class="sections"><details open><summary>My progress is missing</summary><div><p>Connect to the internet. Use the same sign-in method and account as on your previous device. If you see stage 1 unexpectedly, stop playing and check the signed-in account before syncing. Google sign-in may be limited to test accounts.</p><p>If saves conflict, stop playing on both devices and compare progress in Settings → Cloud save. Loading a server save can overwrite unsynced changes. Keep the original installation if you still have a guest save.</p></div></details>
+<details><summary>My rubies have not arrived</summary><div><p>Avoid buying again. If approval is pending, wait for the result. Reopen the game with the account used at checkout. Sync now, then choose Shop → Buy rubies → Check delivery. If needed, email us the product name and purchase time.</p><p>Your synced ruby balance belongs to your game account. Restoring purchases through Apple does not issue the same rubies again.</p></div></details>
+<details><summary>How do I restore the Spectrum Pack?</summary><div><p>Sign in to the App Store with the Apple Account used to buy the pack. In FINAL BOSS, connect to the internet and open Settings → Restore purchases. Pick a trail under Spectrum Pack and tap Equip.</p></div></details>
+<details><summary>Refunds and ruby adjustments</summary><div><p>Apple handles refund requests. A confirmed refund adjusts the rubies credited for that purchase. If your balance is too low, future grants cover the shortfall first. <a href="https://support.apple.com/en-us/118223" rel="noreferrer">Request a refund from Apple</a></p></div></details>
+<details><summary>Online matches and invitations</summary><div><p>Clear ST.5 to open the Arena. A cloud match replays a verified run, so your rival can be offline. Daily and weekly rankings and cloud matches may include virtual pilots. If a QR code fails, paste the full invitation instead.</p></div></details></div>
+<div class="aside"><section class="card"><h2>Contact support</h2><p>Tell us your iPhone model, iOS version, the time and time zone, and what went wrong. To report a gallery entry or abuse, include the visible callsign and where you saw it.</p><a dir="ltr" class="mail" href="mailto:jy.production.aus@gmail.com">jy.production.aus@gmail.com</a><p class="warn">Never send passwords, verification or recovery codes, or full payment details. Hide personal information in screenshots.</p></section>
+<div class="related"><a href="privacy.html#en">Privacy policy<span aria-hidden="true">→</span></a><a href="delete-account.html#en">Delete your game account<span aria-hidden="true">→</span></a></div></div></div>
+<footer><strong>jy production studio</strong><a href="#languages" data-top>Back to top ↑</a></footer></div></article>
+<article id="ko" lang="ko">
+
+<nav class="menu wrap" aria-label="지원 페이지"><a href="index.html#ko" aria-current="page">고객 지원</a><a href="privacy.html#ko">개인정보</a><a href="delete-account.html#ko">계정 삭제</a></nav>
+<div class="wrap"><div class="hero"><svg viewBox="0 0 360 230" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<path d="M87 230 286 0h-60L75 230H0L271 0H110l250 151v74l-127-46 67 51" fill="#65bcff" opacity=".21"/>
+<g stroke="#fff" stroke-width="3" opacity=".86"><path d="m54 84 79-33m84 152 97-41m-252-15 74-31m-32 92 52-23m146-65 45-19m-220-23 62-25"/></g>
+<g transform="translate(209 114) rotate(63)" stroke="#091735" stroke-width="5" stroke-linejoin="round">
+<path d="M-14 49-5 102 0 152 13 49" fill="#ff8033"/><path d="M-9 52 0 103 8 52" fill="#fff4b4" stroke-width="2"/>
+<path d="M-14-31-94 22-96 39-10 26M14-31 94 22 96 39 10 26" fill="#f9fdff"/>
+<path d="M-23-21-77 15-78 34-20 22m43-43 54 36 1 19-58-12" fill="#80c5ff" stroke-width="3"/>
+<path d="M-61 3-63 32-47 30-45-8M61 3 63 32 47 30 45-8" fill="#ffb729" stroke-width="3"/>
+<path d="M-16 23-50 54-48 66-10 56M16 23 50 54 48 66 10 56" fill="#ffcf3f"/>
+<path d="M0-103 Q-34-28-15 61H15Q34-28 0-103Z" fill="#fafcff"/>
+<path d="M0-92Q-10 17 0 57L14 56Q30-24 0-92" fill="#74b8ee" stroke="none"/>
+<path d="M0-56Q-18-40-10-9L0 0 10-9Q18-40 0-56Z" fill="#153b7d"/>
+<path d="M-6-16q-3-14 4-24" stroke="#c5f3ff" stroke-linecap="round"/>
+<path d="M-15 33H14M-17 44H17M-13 55H13" stroke-width="4"/>
+</g><path d="M93 44v26m-13-13h26m207 117v18m-9-9h18" stroke="#ffde56" stroke-width="6"/>
+</svg><div class="lead"><span class="badge" lang="en">FINAL BOSS / SKY RIVALS</span><h1>고객 지원</h1><p>계정 복구부터 구매 확인, 온라인 대전까지 필요한 해결 방법을 찾아보세요.</p></div></div>
+<div class="layout"><div class="sections"><details open><summary>진행도가 사라졌어요</summary><div><p>인터넷 연결을 확인하고 이전 기기에서 쓰던 로그인 방법과 계정으로 접속하세요. 갑자기 1단계가 보이면 플레이를 멈추고 동기화하기 전에 로그인한 계정을 확인하세요. Google 로그인은 테스트 계정으로 제한될 수 있습니다.</p><p>저장 내용이 다르면 두 기기 모두 플레이를 멈추고 설정 → 클라우드 저장에서 비교하세요. 서버 저장본을 불러오면 동기화되지 않은 기록을 잃을 수 있습니다. 예전 게스트 기록이 있다면 기존 기기의 앱을 삭제하지 마세요.</p></div></details>
+<details><summary>충전한 루비가 들어오지 않아요</summary><div><p>다시 구매하지 마세요. 승인 대기 중이라면 결과를 기다리세요. 구매한 게임 계정으로 앱을 다시 열고 ‘지금 동기화’를 누른 후 상점 → 루비 충전 → 지급 확인을 선택하세요. 해결되지 않으면 상품명과 구매 시각을 이메일로 알려주세요.</p><p>동기화한 루비 잔액은 구매 당시의 게임 계정에 연결됩니다. Apple 구입 복원으로 같은 루비가 다시 지급되지는 않습니다.</p></div></details>
+<details><summary>스펙트럼 팩을 복원하고 싶어요</summary><div><p>팩을 구매한 Apple 계정으로 App Store에 로그인하세요. 인터넷이 연결된 상태에서 FINAL BOSS의 설정 → 구매 복원을 선택한 뒤 스펙트럼 팩에서 원하는 궤적을 장착하세요.</p></div></details>
+<details><summary>환불과 루비 잔액 조정</summary><div><p>환불은 Apple에 신청하세요. 환불이 확인되면 지급된 루비가 환불 비율에 따라 조정됩니다. 잔액이 부족하면 이후 지급되는 루비에서 부족분을 먼저 정산합니다. <a href="https://support.apple.com/en-us/118223" rel="noreferrer">Apple 환불 신청 안내</a></p></div></details>
+<details><summary>온라인 대전과 초대</summary><div><p>ST.5를 클리어하면 아레나가 열립니다. 클라우드 대전은 검증된 기록으로 진행되어 상대가 접속하지 않아도 됩니다. 일일·주간 순위와 클라우드 대전에 가상 파일럿도 참가할 수 있습니다. QR 코드가 인식되지 않으면 초대 문구 전체를 붙여 넣어 보세요.</p></div></details></div>
+<div class="aside"><section class="card"><h2>고객 지원 문의</h2><p>iPhone 기종, iOS 버전, 발생 시각과 시간대, 문제 상황을 알려주세요. 갤러리 게시물이나 부정행위를 신고하려면 화면에 표시된 호출명과 발견한 위치를 함께 적어 주세요.</p><a dir="ltr" class="mail" href="mailto:jy.production.aus@gmail.com">jy.production.aus@gmail.com</a><p class="warn">비밀번호, 인증·복구 코드, 결제 정보는 보내지 마세요. 화면을 첨부할 때는 개인정보를 가려 주세요.</p></section>
+<div class="related"><a href="privacy.html#ko">개인정보 처리방침<span aria-hidden="true">→</span></a><a href="delete-account.html#ko">게임 계정 삭제<span aria-hidden="true">→</span></a></div></div></div>
+<footer><strong>jy production studio</strong><a href="#languages" data-top>맨 위로 ↑</a></footer></div></article>
+<article id="ja" lang="ja">
+
+<nav class="menu wrap" aria-label="案内ページ"><a href="index.html#ja" aria-current="page">サポート</a><a href="privacy.html#ja">プライバシー</a><a href="delete-account.html#ja">アカウント削除</a></nav>
+<div class="wrap"><div class="hero"><svg viewBox="0 0 360 230" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<path d="M87 230 286 0h-60L75 230H0L271 0H110l250 151v74l-127-46 67 51" fill="#65bcff" opacity=".21"/>
+<g stroke="#fff" stroke-width="3" opacity=".86"><path d="m54 84 79-33m84 152 97-41m-252-15 74-31m-32 92 52-23m146-65 45-19m-220-23 62-25"/></g>
+<g transform="translate(209 114) rotate(63)" stroke="#091735" stroke-width="5" stroke-linejoin="round">
+<path d="M-14 49-5 102 0 152 13 49" fill="#ff8033"/><path d="M-9 52 0 103 8 52" fill="#fff4b4" stroke-width="2"/>
+<path d="M-14-31-94 22-96 39-10 26M14-31 94 22 96 39 10 26" fill="#f9fdff"/>
+<path d="M-23-21-77 15-78 34-20 22m43-43 54 36 1 19-58-12" fill="#80c5ff" stroke-width="3"/>
+<path d="M-61 3-63 32-47 30-45-8M61 3 63 32 47 30 45-8" fill="#ffb729" stroke-width="3"/>
+<path d="M-16 23-50 54-48 66-10 56M16 23 50 54 48 66 10 56" fill="#ffcf3f"/>
+<path d="M0-103 Q-34-28-15 61H15Q34-28 0-103Z" fill="#fafcff"/>
+<path d="M0-92Q-10 17 0 57L14 56Q30-24 0-92" fill="#74b8ee" stroke="none"/>
+<path d="M0-56Q-18-40-10-9L0 0 10-9Q18-40 0-56Z" fill="#153b7d"/>
+<path d="M-6-16q-3-14 4-24" stroke="#c5f3ff" stroke-linecap="round"/>
+<path d="M-15 33H14M-17 44H17M-13 55H13" stroke-width="4"/>
+</g><path d="M93 44v26m-13-13h26m207 117v18m-9-9h18" stroke="#ffde56" stroke-width="6"/>
+</svg><div class="lead"><span class="badge" lang="en">FINAL BOSS / SKY RIVALS</span><h1>プレイヤーサポート</h1><p>セーブデータの復元、購入内容の確認、オンライン対戦で困ったときにご覧ください。</p></div></div>
+<div class="layout"><div class="sections"><details open><summary>進行状況が表示されない</summary><div><p>インターネット接続を確認し、以前と同じ方法とアカウントでログインしてください。突然ステージ1が表示された場合はプレイを中断し、同期する前にアカウントを確認してください。Googleログインはテスト用アカウントに限られる場合があります。</p><p>セーブ内容が異なる場合は両端末でプレイを止め、設定 → クラウド保存で確認してください。サーバーのデータを読み込むと未同期の変更が失われることがあります。以前のゲストデータがある場合は元の端末のアプリを残してください。</p></div></details>
+<details><summary>購入したルビーが届かない</summary><div><p>重複購入を避け、承認待ちの場合は結果を待ってください。購入時のゲームアカウントでアプリを開き直し、同期してからショップのルビー購入画面で受け取り状況を確認してください。届かないときは商品名と購入時刻をメールでお知らせください。</p><p>同期済みのルビー残高は購入時のゲームアカウントに紐付きます。Appleの購入復元で同じルビーが再付与されることはありません。</p></div></details>
+<details><summary>スペクトラムパックを復元したい</summary><div><p>購入時のApple AccountでApp Storeにサインインします。通信できる状態でFINAL BOSSの設定から購入を復元し、スペクトラムパックで使いたい飛行軌跡を装備してください。</p></div></details>
+<details><summary>返金とルビー残高の調整</summary><div><p>返金はAppleに申請してください。返金の確定後、返金割合に応じてルビーが調整されます。残高が足りない場合は次回以降の付与分から不足額を先に精算します。<a href="https://support.apple.com/en-us/118223" rel="noreferrer">Appleの返金手続き</a></p></div></details>
+<details><summary>オンライン対戦と招待</summary><div><p>ST.5クリア後にアリーナが開放されます。クラウド対戦は検証済みの記録を使うため、相手がオフラインでも対戦できます。日別・週間ランキングとクラウド対戦には仮想パイロットも参加する場合があります。QRコードを読み込めないときは招待文をすべて貼り付けてください。</p></div></details></div>
+<div class="aside"><section class="card"><h2>サポートへ連絡</h2><p>iPhoneの機種、iOSのバージョン、発生時刻とタイムゾーン、問題の内容をお知らせください。ギャラリーへの投稿や不正行為の報告には、表示されたコールサインと見つけた場所を添えてください。</p><a dir="ltr" class="mail" href="mailto:jy.production.aus@gmail.com">jy.production.aus@gmail.com</a><p class="warn">パスワード、認証コード、復旧コード、決済情報は送らないでください。画像を添付する場合は個人情報を隠してください。</p></section>
+<div class="related"><a href="privacy.html#ja">プライバシーポリシー<span aria-hidden="true">→</span></a><a href="delete-account.html#ja">ゲームアカウントの削除<span aria-hidden="true">→</span></a></div></div></div>
+<footer><strong>jy production studio</strong><a href="#languages" data-top>先頭へ ↑</a></footer></div></article></main>
+<script>(()=>{const links=[...document.querySelectorAll('.pick a')],panels=[...document.querySelectorAll('main article')];function select(){
+const next=location.hash.slice(1),lang=panels.some(a=>a.lang===next)?next:'en';
+document.documentElement.lang=lang;
+for(const a of links){if(a.lang===lang)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')}
+for(const a of panels){a.hidden=a.lang!==lang;if(!a.hidden)document.title='FINAL BOSS: Sky Rivals · '+a.querySelector('h1').textContent}
+}
+window.addEventListener('hashchange',()=>{select();window.scrollTo(0,0)});select();
+for(const a of document.querySelectorAll('[data-top]'))a.addEventListener('click',e=>{e.preventDefault();document.querySelector('header').scrollIntoView();document.querySelector('.pick a[aria-current]').focus({preventScroll:true})});
+window.addEventListener('load',()=>window.scrollTo(0,0))})();</script></body></html>
